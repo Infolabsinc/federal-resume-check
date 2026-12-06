@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Two-Page Federal Resume Check (Free, Private) | Info Labs Inc</title>
+<meta name="description" content="Check your federal resume against the USAJOBS two-page limit and OPM guidance. See where your space goes and what to cut. Runs on your device.">
+<meta property="og:title" content="Two-Page Federal Resume Check (Free, Private) | Info Labs Inc"><meta property="og:description" content="Check your federal resume against the USAJOBS two-page limit and OPM guidance. See where your space goes and what to cut. Runs on your device."><meta property="og:type" content="website">
+<meta name="theme-color" content="#003060">
+<style>
+:root{--navy:#003060;--deep:#00203F;--gold:#E9B949;--ink:#0B1F3A;--ink2:#3B5273;--line:#D5DEE9;--pale:#F3F6FA;--red:#B42318;--redbg:#FEF3F2;--amber:#8A5A00;--amberbg:#FFF8E6;--green:#17663A;--greenbg:#EEF8F1;--blue:#0B4F9E;--bluebg:#EEF4FC}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.55;font-size:1rem}
+a{color:var(--blue)}a:focus-visible,button:focus-visible,textarea:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+.top{background:var(--deep);color:#fff}
+.top .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;padding-top:14px;padding-bottom:14px;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;color:#fff;text-decoration:none;font-weight:700;letter-spacing:.02em}
+.brand svg{width:34px;height:34px;flex:none}
+.top small{color:#B9CBE0;font-size:.8125rem}
+.hero{background:var(--navy);color:#fff;padding:44px 0 40px}
+.hero h1{font-size:clamp(1.7rem,4.4vw,2.6rem);line-height:1.12;margin:0 0 14px;letter-spacing:-.01em}
+.hero p{font-size:1.125rem;max-width:720px;margin:0;color:#E4ECF5}
+.pills{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0 0;padding:0;list-style:none}
+.pills li{border:1px solid #5C82AE;border-radius:999px;padding:5px 12px;font-size:.8125rem;color:#E4ECF5}
+main section{padding:36px 0;border-bottom:1px solid var(--line)}
+h2{font-size:1.4rem;margin:0 0 6px;color:var(--navy);letter-spacing:-.005em}
+h3{font-size:1.0625rem;margin:0 0 4px;color:var(--navy)}
+.sub{color:var(--ink2);margin:0 0 18px}
+label{font-weight:600;display:block;margin:0 0 6px}
+textarea,input[type=text],select{width:100%;font:inherit;color:var(--ink);border:1.5px solid #9FB3C8;border-radius:8px;padding:12px 14px;background:#fff}
+textarea{min-height:190px;resize:vertical}
+.btn{font:inherit;font-weight:700;border-radius:8px;padding:12px 20px;border:2px solid var(--navy);background:var(--navy);color:#fff;cursor:pointer}
+.btn:hover{background:var(--deep)}
+.btn.gold{background:var(--gold);border-color:var(--gold);color:var(--deep)}
+.btn.line{background:#fff;color:var(--navy)}
+.btn.sm{padding:7px 12px;font-size:.875rem;font-weight:600}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.hint{font-size:.875rem;color:var(--ink2);margin:8px 0 0}
+.card{border:1px solid var(--line);border-radius:12px;padding:18px 20px;background:#fff}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.grid2>*,.grid3>*{min-width:0}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}.hero{padding:32px 0}}
+.verdict{border-radius:14px;padding:22px 24px;border:2px solid;margin:0 0 20px}
+.verdict h2{margin:0 0 6px;font-size:1.5rem}
+.verdict p{margin:0}
+.v-red{background:var(--redbg);border-color:var(--red)}.v-red h2{color:var(--red)}
+.v-amber{background:var(--amberbg);border-color:#D9A300}.v-amber h2{color:var(--amber)}
+.v-blue{background:var(--bluebg);border-color:#7AA7DB}.v-blue h2{color:var(--blue)}
+.v-green{background:var(--greenbg);border-color:#6DB58A}.v-green h2{color:var(--green)}
+.flag{border-left:5px solid;border-radius:8px;padding:12px 16px;margin:0 0 10px;background:var(--pale)}
+.flag b{display:block}
+.flag.red{border-color:var(--red);background:var(--redbg)}.flag.amber{border-color:#D9A300;background:var(--amberbg)}.flag.green{border-color:#6DB58A;background:var(--greenbg)}.flag.blue{border-color:#7AA7DB;background:var(--bluebg)}
+.flag q{font-style:italic;color:var(--ink2);quotes:"\201C" "\201D"}
+.tag{display:inline-block;font-size:.75rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:4px;padding:2px 7px;margin-right:8px;vertical-align:1px}
+.tag.red{background:var(--red);color:#fff}.tag.amber{background:#D9A300;color:#2A1C00}.tag.green{background:var(--green);color:#fff}.tag.blue{background:var(--blue);color:#fff}
+mark{background:#FFE08A;color:inherit;padding:0 2px;border-radius:3px}mark.r{background:#FFC9C2}
+.msgview{white-space:pre-wrap;word-break:break-word;border:1px solid var(--line);border-radius:10px;padding:14px 16px;background:var(--pale);max-height:320px;overflow:auto;font-size:.9375rem}
+ol.steps,ul.plain{margin:0;padding-left:22px}ol.steps li,ul.plain li{margin:0 0 8px}
+fieldset{border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin:0}legend{font-weight:700;padding:0 6px;color:var(--navy)}
+.checks label{font-weight:400;display:flex;gap:10px;align-items:flex-start;margin:0 0 8px}.checks input{margin-top:5px;flex:none;width:18px;height:18px}
+.copybox{white-space:pre-wrap;border:1px dashed #9FB3C8;border-radius:10px;padding:14px 16px;background:#fff;font-size:.9375rem}
+footer{background:var(--deep);color:#C9D7E6;padding:30px 0;font-size:.875rem}footer a{color:#fff}footer p{margin:0 0 8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+[hidden]{display:none!important}
+.meter{height:14px;border-radius:999px;background:#E3EAF2;overflow:hidden}.meter i{display:block;height:100%;background:var(--navy)}
+.bar{display:flex;height:30px;border-radius:8px;overflow:hidden;border:1px solid var(--line)}.bar span{display:block;min-width:2px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin:10px 0 0;padding:0;list-style:none;font-size:.875rem}.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);font-size:.9375rem;vertical-align:top}th{font-size:.75rem;letter-spacing:.06em;text-transform:uppercase;color:var(--ink2)}
+@media print{.noprint,.top,footer,.hero .pills{display:none!important}.hero{background:#fff;color:#000;padding:0}.hero p{color:#000}main section{border:0;padding:12px 0}}
+
+.drop{border:2px dashed #9FB3C8;border-radius:10px;padding:16px;background:var(--pale)}.drop.over{border-color:var(--navy);background:#E3EAF2}.drop input{font:inherit;max-width:100%;width:100%}
+</style>
+</head>
+<body>
+<a class="sr" href="#main">Skip to the tool</a>
+<header class="top"><div class="wrap">
+<a class="brand" href="https://www.infolabsinc.com/" rel="noopener"><svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="8" fill="#fff"/><path fill="#003060" d="M30 10h24v3H30zM30 16h24v8H30zM18 28h36v3H18zM18 34h36v8H18zM8 46h46v3H8zM8 52h46v8H8z"/></svg><span>INFO LABS INC</span></a>
+<small>A free tool from a federal staffing contractor. No sign-up. No ads.</small>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<h1>Two-page federal resume check</h1>
+<p>Federal jobs now take resumes of two pages at most. Check yours against the rules in a few seconds, see exactly where your two pages are going, and find out what to cut first.</p>
+<ul class="pills"><li>Your resume never leaves your device</li><li>PDF, Word or pasted text</li><li>No account, no tracking</li><li>Built on OPM and USAJOBS guidance</li></ul>
+</div></div>
+
+<main id="main">
+<section><div class="wrap">
+<h2>1. Add your resume</h2>
+<p class="sub">Choose the file for an exact page count, or paste the text. Either way it is read here, inside this page.</p>
+<div class="grid2">
+<div>
+<label for="file">Resume file (PDF or Word .docx)</label>
+<div id="drop" class="drop"><input type="file" id="file" accept=".pdf,.docx,.txt,.rtf,application/pdf,application/vnd.openxmlformats-officedocument.wordprocessingml.document"><p class="hint">Or drag the file onto this box.</p></div>
+<p class="hint" id="filestate" aria-live="polite"></p>
+</div>
+<div>
+<label for="text">Or paste the resume text</label>
+<textarea id="text" spellcheck="false" style="min-height:130px" placeholder="Paste your resume here. It stays on your device."></textarea>
+</div>
+</div>
+<div style="margin-top:22px">
+<label for="ann">The job announcement (optional, but worth it)</label>
+<textarea id="ann" spellcheck="false" style="min-height:110px" placeholder="Paste the Duties and Qualifications sections from the USAJOBS announcement. You will see which of its main terms your resume already uses."></textarea>
+</div>
+<p class="row" style="margin-top:20px"><button class="btn gold" type="button" id="check">Check my resume</button><button class="btn line" type="button" id="sample">Try a sample resume</button><button class="btn line" type="button" id="clear">Clear</button></p>
+<p class="flag red" id="err" hidden role="alert"></p>
+</div></section>
+
+<section id="result" hidden aria-live="polite"><div class="wrap">
+<h2>2. Your results</h2>
+<p class="sub">Checked against what OPM and USAJOBS say a two-page federal resume needs.</p>
+<div id="resultbody"></div>
+<p class="row noprint" style="margin-top:20px"><button class="btn line sm" type="button" id="print">Print this report</button></p>
+</div></section>
+
+<section><div class="wrap">
+<h2>What a two-page federal resume needs</h2>
+<p class="sub">A short version of the official guidance. Your announcement always comes first: if it asks for something more, include it.</p>
+<div class="grid3">
+<div class="card"><h3>Include</h3><ul class="plain"><li>Your name, email and phone number.</li><li>For each relevant job: title, employer, start and end dates as month and year, and hours per week.</li><li>For federal jobs: the series and grade.</li><li>How your work meets the qualifications in the announcement.</li><li>Education, certifications or licenses, when the job requires them.</li></ul></div>
+<div class="card"><h3>Leave out</h3><ul class="plain"><li>Your Social Security number.</li><li>Photos of yourself.</li><li>Age, sex, religion and other personal details.</li><li>Classified or sensitive government information.</li><li>Password-protected or digitally signed files.</li></ul></div>
+<div class="card"><h3>How to fit two pages</h3><ul class="plain"><li>Put recent and relevant work first.</li><li>Cut or shrink old and unrelated jobs.</li><li>Use the announcement's own words where they are true for you.</li><li>Lead with results and numbers.</li><li>Keep the type readable. Shrinking the font to squeeze more in works against you.</li></ul></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>How this tool works, and its limits</h2>
+<div class="grid3">
+<div class="card"><h3>It is private</h3><p>Your resume is opened and read by your own browser. It is not uploaded, stored or seen by anyone, including us. A resume holds your address, phone number and work history, so it should not be sent to a website just to count its pages.</p></div>
+<div class="card"><h3>It checks rules, not quality</h3><p>It looks for the things the guidance asks for and the things it says to leave out, and it measures where your space goes. It cannot judge whether you qualify. A human resources specialist decides that.</p></div>
+<div class="card"><h3>It can miss things</h3><p>Resumes are laid out in many ways, and a check like this can misread an unusual one. Treat the results as a careful second look, then read your resume against the announcement yourself.</p></div>
+</div>
+<p class="hint" style="margin-top:18px">Sources: the USAJOBS Help Center page on the <a href="https://help.usajobs.gov/faq/application/documents/resume/page-limit" rel="noopener" target="_blank">resume page limit</a> and OPM's applicant guidance on the two-page resume limit under the Merit Hiring Plan. Guidance checked December 2026. Info Labs Inc is not affiliated with OPM or USAJOBS, and this tool is not an official government service.</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<p><b style="color:#fff">Info Labs Inc.</b> IT and professional staffing for government and industry. Herndon, Virginia. Since 2007.</p>
+<p>We are a federal prime contractor and an SBA 8(a), EDWOSB and WOSB certified small business.</p>
+<p><a href="https://www.infolabsinc.com/careers/" rel="noopener">See our open jobs</a> &nbsp;|&nbsp; <a href="https://www.infolabsinc.com/" rel="noopener">infolabsinc.com</a> &nbsp;|&nbsp; <a href="https://infolabsinc.github.io/recruiter-check/">Our other free tool: Is this recruiter real?</a></p>
+<p>Version 1.0, December 2026. Free to use and share.</p>
+</div></footer>
+
+<script src="./pdf.min.js"></script>
+<script>window.PDF_WORKER="./pdf.worker.min.js";</script>
+<script>
+"use strict";
+/* Two-page federal resume check. A free tool from Info Labs Inc.
+   Your resume is read inside this page, on your device. It is never uploaded: this file has no code that sends data anywhere. */
+
+var MONTHS = "jan(?:uary)?|feb(?:ruary)?|mar(?:ch)?|apr(?:il)?|may|jun(?:e)?|jul(?:y)?|aug(?:ust)?|sep(?:t(?:ember)?)?|oct(?:ober)?|nov(?:ember)?|dec(?:ember)?";
+var MY = "(?:(?:" + MONTHS + ")\\.?,?\\s+\\d{4}|\\d{1,2}\\s*/\\s*\\d{4}|\\d{1,2}\\s*/\\s*\\d{1,2}\\s*/\\s*\\d{4}|\\d{4}\\s*-\\s*\\d{2})";
+var DASH = "\\s*(?:-|\\u2013|\\u2014|to|through|until)\\s*";
+var RANGE_MY = new RegExp("(" + MY + ")" + DASH + "(" + MY + "|present|current|now|ongoing|today)", "gi");
+var RANGE_Y = new RegExp("(?<![\\d/])((?:19|20)\\d{2})" + DASH + "((?:19|20)\\d{2}|present|current|now)(?![\\d/])", "gi");
+var HOURS = /(\d{1,2}(?:\.\d)?)\s*\+?\s*(?:hours?|hrs?)\s*(?:per|a|each|\/|every)\s*(?:week|wk)|(?:hours?|hrs?)\s*(?:per|a|\/)\s*(?:week|wk)\s*[:\-]?\s*(\d{1,2})|\bfull[- ]time\s*\(\s*40\b/gi;
+var FILLER = ["responsible for","duties include","tasked with","worked on","helped with","assisted with","assisted in","in order to","various","a variety of","successfully","utilized","utilizing","as needed","on a daily basis","day-to-day","team player","hard-working","detail-oriented","results-driven","self-starter","proven track record","references available","dynamic","synergy","go-getter","think outside the box"];
+var STOP = "a an and are as at be by for from has have in is it its of on or that the this to was were will with you your our we they their not but if can may must should than then there these those who whom which what when where how all any each other such per via into over under within without about also both more most some no nor only own same so too very just being been do does did having he she his her them us i me my am up out off above below between during before after again further once here why while including include includes required requirements require ability able experience work working job position duties role knowledge skills skill years year one two three using use used based related provide provides ensure ensures support supports perform performs performing well etc e.g i.e specialized environment applicants applicant describe must least equivalent level grade series announcement qualifications qualify federal government agency following demonstrated demonstrates".split(" ");
+var EDU = /\b(bachelor|master|associate|doctorate|ph\.?d|b\.?s\.?|b\.?a\.?|m\.?s\.?|m\.?a\.?|m\.?b\.?a|j\.?d\.?|diploma|ged|high school|university|college|institute|certificat(?:e|ion)|licen[sc]e)\b/i;
+
+function esc(s){return String(s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function words(s){return (s.match(/[A-Za-z0-9][A-Za-z0-9'&+#./-]*/g)||[]);}
+function yearOf(s){var m=/(19|20)\d{2}/.exec(s);return m?+m[0]:null;}
+
+function findJobs(text){
+  var found=[], m;
+  RANGE_MY.lastIndex=0;
+  while((m=RANGE_MY.exec(text))){ found.push({i:m.index,end:m.index+m[0].length,raw:m[0].replace(/\s+/g," "),start:m[1],stop:m[2],monthOk:true}); }
+  RANGE_Y.lastIndex=0;
+  while((m=RANGE_Y.exec(text))){
+    var inside = found.some(function(f){return m.index>=f.i && m.index<f.end;});
+    if(!inside){ found.push({i:m.index,end:m.index+m[0].length,raw:m[0].replace(/\s+/g," "),start:m[1],stop:m[2],monthOk:false}); }
+  }
+  /* A date range on a school line is education, not a job. */
+  found = found.filter(function(f){ var a=text.lastIndexOf("\n",f.i)+1, b=text.indexOf("\n",f.end); var line=text.slice(a,b<0?text.length:b); return !/\b(university|college|school|institute|academy|bachelor|master|associate|degree|diploma|b\.?s\.?|b\.?a\.?|m\.?s\.?|m\.?b\.?a|ph\.?d)\b/i.test(line); });
+  found.sort(function(a,b){return a.i-b.i;});
+  return found;
+}
+
+/* Cut the resume into blocks: the header before the first job, each job, and anything after a later section heading. */
+function sections(text, jobs){
+  var heads=[], re=/^[ \t]*(education|academic|certifications?|licenses?|training|skills|technical skills|core competencies|awards|honors|publications|references|languages|volunteer|affiliations|clearance|additional information|summary|professional summary|objective|profile)\b[^\n]{0,30}$/gim, m;
+  while((m=re.exec(text))){ heads.push({i:m.index,name:m[1].toLowerCase()}); }
+  var lineStart=function(i){var p=text.lastIndexOf("\n",i-1);var p2=text.lastIndexOf("\n",p-1);return Math.max(0,(i-p<60&&p2>=0)?p2+1:p+1);};
+  var cuts=[];
+  jobs.forEach(function(j,k){ cuts.push({i:lineStart(j.i),kind:"job",job:j,label:"Job "+(k+1)}); });
+  heads.forEach(function(h){ if(/education|academic|certif|licen|training/.test(h.name)) cuts.push({i:h.i,kind:"edu",label:"Education and training"}); else if(/summary|objective|profile/.test(h.name)) cuts.push({i:h.i,kind:"sum",label:"Summary"}); else cuts.push({i:h.i,kind:"other",label:"Skills and other"}); });
+  cuts.sort(function(a,b){return a.i-b.i;});
+  var out=[], firstCut=cuts.length?cuts[0].i:text.length;
+  if(firstCut>0) out.push({kind:"head",label:"Name and contact",text:text.slice(0,firstCut)});
+  cuts.forEach(function(c,k){ var end=k+1<cuts.length?cuts[k+1].i:text.length; if(end>c.i) out.push({kind:c.kind,label:c.label,job:c.job,text:text.slice(c.i,end)}); });
+  /* Neighbouring parts of the same kind, such as Education then Certifications, are shown as one. */
+  var merged=[]; out.forEach(function(s){ var last=merged[merged.length-1]; if(last&&s.kind!=="job"&&last.kind===s.kind){ last.text+="\n"+s.text; } else merged.push(s); }); out=merged;
+  out.forEach(function(s){s.words=words(s.text).length;});
+  return out.filter(function(s){return s.words>0;});
+}
+
+function keyTerms(ann){
+  var toks=(ann.toLowerCase().match(/[a-z][a-z0-9+#.-]*[a-z0-9+#]|[a-z]/g)||[]).filter(function(w){return w.length>2;});
+  var uni={}, bi={};
+  for(var i=0;i<toks.length;i++){
+    var w=toks[i]; if(/\d/.test(w)) continue; if(STOP.indexOf(w)<0) uni[w]=(uni[w]||0)+1;
+    if(i+1<toks.length){ var w2=toks[i+1]; if(STOP.indexOf(w)<0&&STOP.indexOf(w2)<0&&!/\d/.test(w2)){ var b=w+" "+w2; bi[b]=(bi[b]||0)+1; } }
+  }
+  var bigrams=Object.keys(bi).filter(function(b){return bi[b]>=2;}).sort(function(a,b){return bi[b]-bi[a];}).slice(0,12);
+  var covered={}; bigrams.forEach(function(b){b.split(" ").forEach(function(w){covered[w]=1;});});
+  var singles=Object.keys(uni).filter(function(w){return uni[w]>=2&&!covered[w];}).sort(function(a,b){return uni[b]-uni[a];}).slice(0,18);
+  var out=bigrams.concat(singles);
+  if(out.length<10){ Object.keys(uni).filter(function(w){return w.length>=6&&!covered[w]&&out.indexOf(w)<0;}).sort(function(a,b){return uni[b]-uni[a]||b.length-a.length;}).slice(0,10-out.length).forEach(function(w){out.push(w);}); }
+  return out;
+}
+
+function analyze(input){
+  var text=(input.text||"").replace(/\r/g,"").replace(/[ \t]+\n/g,"\n").replace(/\u00a0/g," ");
+  var R={must:[],should:[],good:[],info:{}};
+  var wc=words(text).length; R.info.words=wc;
+  var pages=input.pages||null, est=!pages;
+  if(est){ pages=Math.max(1,Math.ceil(wc/560)); }
+  var exact = input.kind==="docx" ? "This Word file does not store its page count. Save it as a PDF and check that for an exact count." : "Choose the file itself, as a PDF, for an exact page count.";
+  R.info.pages=pages; R.info.estimated=est;
+
+  /* 1. Length */
+  if(!est){
+    if(pages>2) R.must.push({t:"Your resume is "+pages+" pages. The limit is 2.",d:"USAJOBS will not accept it. You need to cut about "+Math.round((1-2/pages)*100)+"% of it. The space chart below shows where to start."});
+    else R.good.push("Length: "+pages+" page"+(pages>1?"s":"")+". Within the two-page limit.");
+  } else {
+    if(wc>1250) R.must.push({t:"About "+wc.toLocaleString()+" words. That is very likely more than two pages.",d:"Two pages at a readable size hold roughly 900 to 1,100 words. "+exact});
+    else if(wc>1000) R.should.push({t:"About "+wc.toLocaleString()+" words. This will be tight on two pages.",d:"It can fit, but only with small type or narrow margins, which hurts readability. Aim for under 1,000 words. "+exact});
+    else R.good.push("Length: about "+wc.toLocaleString()+" words, which normally fits on two pages. "+exact);
+  }
+  if(input.kind==="pdf" && wc<80 && pages){ R.must.push({t:"We could not read text in this PDF.",d:"It may be a scan or a picture of a resume. Federal HR staff and USAJOBS need real text. Save it from Word or Google Docs as a PDF, or paste the text here."}); }
+
+  /* 2. Contact */
+  var email=/[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i.test(text), phone=/(?:\+?1[\s.-]?)?\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}\b/.test(text);
+  if(email&&phone) R.good.push("Contact: email and phone number found.");
+  else R.must.push({t:"Contact details are incomplete.",d:"We could not find "+(!email&&!phone?"an email address or a phone number":!email?"an email address":"a phone number")+". OPM's guidance asks for your name, email and phone."});
+
+  /* 3. Jobs: dates and hours */
+  var jobs=findJobs(text), secs=sections(text,jobs);
+  var jobSecs=secs.filter(function(s){return s.kind==="job";});
+  R.info.jobs=jobs.length;
+  if(!jobs.length){
+    R.must.push({t:"We could not find dates for any job.",d:"Each job needs a start and end date written as month and year, for example 03/2021 to 11/2024 or March 2021 to Present."});
+  } else {
+    var noMonth=jobs.filter(function(j){return !j.monthOk;});
+    if(noMonth.length) R.must.push({t:noMonth.length+" of your "+jobs.length+" date ranges show the year only.",d:"Federal HR staff count your experience in months. Write month and year for both ends. Found: "+noMonth.slice(0,3).map(function(j){return j.raw;}).join(", ")+"."});
+    else R.good.push("Dates: all "+jobs.length+" date ranges include month and year.");
+    var withHours=0, missing=[];
+    jobSecs.forEach(function(s){ HOURS.lastIndex=0; if(HOURS.test(s.text)) withHours++; else missing.push(s.job.raw); });
+    if(missing.length) R.must.push({t:"Hours per week are missing on "+missing.length+" of "+jobSecs.length+" jobs.",d:"This is the detail people most often leave out, and without it HR cannot credit the job toward your experience. Add it beside the dates, for example \"40 hours per week\". Missing on: "+missing.slice(0,4).join("; ")+"."});
+    else R.good.push("Hours per week: found on every job.");
+  }
+
+  /* 4. Federal jobs: series and grade */
+  var fedWords=/\b(department of|u\.?s\.? (army|navy|air force|marine|coast guard|postal)|federal|agency|administration|bureau of|gs-?\d|veterans affairs|homeland security|usda|dod|dhs|hhs|nasa|irs|opm|gsa)\b/i.test(text);
+  var hasGrade=/\b(GS|GG|WG|WL|WS|NH|NF|FV|SV|ES|GM|FP|AD)[- ]?(?:\d{3,4}[- ])?\d{1,2}\b/.test(text), hasSeries=/\b(series|\b0?\d{3,4}\b\s*series|-\s?0?\d{3,4}\s?-)/i.test(text)||/\b(GS|GG)-\d{3,4}-\d{1,2}\b/.test(text);
+  if(fedWords && !hasGrade) R.should.push({t:"If any of these jobs were federal, add the series and grade.",d:"For example \"GS-2210-12\". OPM asks for the series and grade on each federal position. If none of your jobs were federal, ignore this."});
+  else if(hasGrade) R.good.push("Federal jobs: a pay plan and grade were found"+(hasSeries?", with a series.":". Add the series number too, for example GS-2210-12."));
+
+  /* 5. Education */
+  var eduSec=secs.filter(function(s){return s.kind==="edu";})[0];
+  if(EDU.test(text)) { var eduYear=eduSec?/(19|20)\d{2}/.test(eduSec.text):/(19|20)\d{2}/.test(text); if(eduSec && !eduYear) R.should.push({t:"Education has no completion date.",d:"Give the school, the degree or certificate, and the date you finished. Add GPA only if the announcement asks for it."}); else R.good.push("Education or certifications found."); }
+  else R.should.push({t:"No education, certification or license was found.",d:"If the announcement requires one, list the school or issuer, the type, and the date you completed it."});
+
+  /* 6. Things to leave out */
+  if(/\b\d{3}-\d{2}-\d{4}\b/.test(text)) R.must.push({t:"This looks like it contains a Social Security number.",d:"Remove it. USAJOBS tells applicants never to put it on a resume."});
+  var personal=[]; [[/\b(date of birth|d\.?o\.?b\.?|born on|birth ?date)\b/i,"date of birth"],[/\bage\s*[:\-]\s*\d{2}\b/i,"age"],[/\b(marital status|married|single)\s*[:\-]/i,"marital status"],[/\b(gender|sex)\s*[:\-]/i,"sex or gender"],[/\b(religion|religious affiliation)\s*[:\-]/i,"religion"],[/\bnationality\s*[:\-]/i,"nationality"]].forEach(function(p){if(p[0].test(text)) personal.push(p[1]);});
+  if(personal.length) R.must.push({t:"Personal details that should not be on a federal resume: "+personal.join(", ")+".",d:"USAJOBS says to leave out personal information such as age, sex and religious affiliation."});
+  if(input.images>0) R.must.push({t:"The file contains "+input.images+" image"+(input.images>1?"s":"")+".",d:"Remove photos of yourself, logos, icons and graphics. USAJOBS says not to include photos, and agencies ask for text only."});
+  if(input.encrypted) R.must.push({t:"The file is password protected or digitally signed.",d:"USAJOBS does not accept encrypted or signed documents. Save a plain copy."});
+  if(input.tables>0||input.textboxes>0) R.should.push({t:"The file uses "+[input.tables>0?input.tables+" table"+(input.tables>1?"s":""):"",input.textboxes>0?"text boxes":""].filter(Boolean).join(" and ")+".",d:"Tables and text boxes can scramble when a resume is read by software. Plain paragraphs and bullets are safer."});
+  var legacy=[]; [[/\bsupervisor\b[^\n]{0,60}(\(?\d{3}\)?[\s.-]?\d{3}[\s.-]?\d{4}|may (we )?contact|contact (me first|permitted|: ?(yes|no)))/i,"supervisor names and phone numbers"],[/\b(salary|pay)\s*[:\-]\s*\$?\s?\d/i,"salary"],[/\breferences (are )?available\b/i,"\"references available\""],[/\b(objective|career objective)\s*[:\n]/i,"an objective statement"],[/\b(hobbies|interests)\s*[:\n]/i,"hobbies"]].forEach(function(p){if(p[0].test(text)) legacy.push(p[1]);});
+  if(legacy.length) R.should.push({t:"Space you can win back: "+legacy.join(", ")+".",d:"These were common on the old long federal resume. They are not on OPM's current list of what a two-page resume needs, so cut them unless your announcement asks for them."});
+
+  /* 7. Space budget */
+  var total=secs.reduce(function(a,s){return a+s.words;},0)||1, nowY=new Date().getFullYear();
+  R.info.sections=secs.map(function(s){ var y=s.job?(/present|current|now|ongoing|today/i.test(s.job.stop)?nowY:yearOf(s.job.stop)):null; return {label:s.label+(s.job?" ("+s.job.raw+")":""),kind:s.kind,words:s.words,pct:Math.round(s.words/total*100),endYear:y}; });
+  var oldJobs=R.info.sections.filter(function(s){return s.kind==="job"&&s.endYear&&nowY-s.endYear>=10;});
+  var oldPct=oldJobs.reduce(function(a,s){return a+s.pct;},0);
+  if(oldJobs.length&&oldPct>=12) R.should.push({t:"Jobs that ended 10 or more years ago take up "+oldPct+"% of your resume.",d:"OPM's advice is to put recent and relevant experience first and remove outdated or unrelated experience. Shrink these to a line or two each, unless they are what qualifies you."});
+  var jobParts=R.info.sections.filter(function(s){return s.kind==="job";});
+  if(jobParts.length>=2){ var first=jobParts[0], biggest=jobParts.slice().sort(function(a,b){return b.words-a.words;})[0]; if(biggest!==first && biggest.words>first.words*1.5) R.should.push({t:"An older job gets more space than your most recent one.",d:"\""+biggest.label+"\" uses "+biggest.pct+"% of the resume, and your first listed job uses "+first.pct+"%. Reviewers weigh recent experience most."}); }
+  var sum=R.info.sections.filter(function(s){return s.kind==="sum";})[0];
+  if(sum&&sum.pct>=12) R.should.push({t:"Your summary takes "+sum.pct+"% of the space.",d:"Three or four lines is enough. HR credits what is under each job, not the summary."});
+
+  /* 8. Wording */
+  var low=text.toLowerCase(), fill=[];
+  FILLER.forEach(function(f){var n=low.split(f).length-1;if(n) fill.push({p:f,n:n});});
+  fill.sort(function(a,b){return b.n-a.n;});
+  var fillTotal=fill.reduce(function(a,f){return a+f.n;},0);
+  R.info.filler=fill.slice(0,8);
+  if(fillTotal>=5) R.should.push({t:fillTotal+" filler phrases found.",d:"These use space without telling the reader anything. Most often: "+fill.slice(0,5).map(function(f){return "\""+f.p+"\" ("+f.n+")";}).join(", ")+". Start each line with what you did and what came of it."});
+  var lines=text.split("\n").map(function(l){return l.trim();}).filter(function(l){return words(l).length>=6;});
+  var longLines=lines.filter(function(l){return words(l).length>45;});
+  if(longLines.length>=2) R.should.push({t:longLines.length+" bullets or paragraphs run over 45 words.",d:"Long blocks are the fastest place to save space. Split or trim them. The longest starts: \""+longLines.sort(function(a,b){return b.length-a.length;})[0].slice(0,90)+"...\""});
+  var withNum=lines.filter(function(l){return /\d/.test(l.replace(MY_STRIP,""));}).length;
+  R.info.numPct=lines.length?Math.round(withNum/lines.length*100):0;
+  if(lines.length>=8&&R.info.numPct<20) R.should.push({t:"Only "+R.info.numPct+"% of your lines include a number.",d:"OPM asks for concise, results-focused language. Numbers do that in the fewest words: how many, how much, how often, how fast."});
+  else if(lines.length>=8) R.good.push("Results: "+R.info.numPct+"% of your lines include a number.");
+  if(/\b(I|my)\b/.test(text) && (text.match(/\bI\b/g)||[]).length>=4) R.should.push({t:"The resume uses \"I\" several times.",d:"Dropping \"I\" saves words on every line: \"Led a team of six\" instead of \"I led a team of six\"."});
+
+  /* 9. Announcement match */
+  if(input.announcement && words(input.announcement).length>=25){
+    var terms=keyTerms(input.announcement), hit=[], miss=[];
+    terms.forEach(function(t){ var stem=t.split(" ").map(function(w){return (w.length>5?w.slice(0,-2):w).replace(/[.+#]/g,"\\$&");}).join("[a-z]*[\\s-]+"); (new RegExp("(^|[^a-z0-9])"+stem,"i").test(text)?hit:miss).push(t); });
+    R.info.match={hit:hit,miss:miss,pct:terms.length?Math.round(hit.length/terms.length*100):0};
+    if(terms.length>=6){ if(R.info.match.pct<50) R.should.push({t:"Your resume uses "+R.info.match.pct+"% of the announcement's main terms.",d:"OPM's advice is to mirror the announcement's wording. Where you truly have the experience, use the announcement's own words for it. Never add a term you cannot back up."}); else R.good.push("Announcement match: "+R.info.match.pct+"% of its main terms appear in your resume."); }
+  }
+  R.ready = R.must.length===0;
+  return R;
+}
+var MY_STRIP = new RegExp(MY,"gi");
+
+/* ---------- Reading files, on this device ---------- */
+function readDocx(buf){
+  var dv=new DataView(buf), n=buf.byteLength, eocd=-1;
+  for(var i=n-22;i>=Math.max(0,n-66000);i--){ if(dv.getUint32(i,true)===0x06054b50){eocd=i;break;} }
+  if(eocd<0) return Promise.reject(new Error("not a docx"));
+  var count=dv.getUint16(eocd+10,true), off=dv.getUint32(eocd+16,true), entries={}, dec=new TextDecoder();
+  for(var k=0;k<count;k++){
+    if(dv.getUint32(off,true)!==0x02014b50) break;
+    var method=dv.getUint16(off+10,true), csize=dv.getUint32(off+20,true), nlen=dv.getUint16(off+28,true), elen=dv.getUint16(off+30,true), clen=dv.getUint16(off+32,true), lho=dv.getUint32(off+42,true);
+    var name=dec.decode(new Uint8Array(buf,off+46,nlen));
+    entries[name]={method:method,csize:csize,lho:lho};
+    off+=46+nlen+elen+clen;
+  }
+  function get(name){
+    var e=entries[name]; if(!e) return Promise.resolve("");
+    var ln=dv.getUint16(e.lho+26,true), le=dv.getUint16(e.lho+28,true), start=e.lho+30+ln+le, data=new Uint8Array(buf,start,e.csize);
+    if(e.method===0) return Promise.resolve(dec.decode(data));
+    if(typeof DecompressionStream==="undefined") return Promise.reject(new Error("old browser"));
+    var ds=new DecompressionStream("deflate-raw"), stream=new Blob([data]).stream().pipeThrough(ds);
+    return new Response(stream).arrayBuffer().then(function(b){return dec.decode(b);});
+  }
+  return Promise.all([get("word/document.xml"),get("docProps/app.xml")]).then(function(r){
+    var xml=r[0], app=r[1];
+    if(!xml) throw new Error("not a docx");
+    var text=xml.replace(/<w:tab\b[^>]*\/>/g,"\t").replace(/<w:br\b[^>]*\/>/g,"\n").replace(/<\/w:p>/g,"\n").replace(/<[^>]+>/g,"").replace(/&amp;/g,"&").replace(/&lt;/g,"<").replace(/&gt;/g,">").replace(/&quot;/g,'"').replace(/&apos;/g,"'");
+    var pm=/<Pages>(\d+)<\/Pages>/.exec(app||"");
+    var media=Object.keys(entries).filter(function(nm){return /^word\/media\//.test(nm);}).length;
+    return {text:text,pages:pm?+pm[1]:null,kind:"docx",images:media,tables:(xml.match(/<w:tbl>/g)||[]).length,textboxes:(xml.match(/<w:txbxContent>/g)||[]).length?1:0,pagesFromWord:!!pm};
+  });
+}
+function readPdf(buf){
+  if(typeof pdfjsLib==="undefined") return Promise.reject(new Error("no pdf reader"));
+  return pdfjsLib.getDocument({data:buf}).promise.then(function(doc){
+    var tasks=[], imgs=0;
+    for(var p=1;p<=doc.numPages;p++){ tasks.push(doc.getPage(p).then(function(page){
+      return Promise.all([page.getTextContent(), page.getOperatorList().catch(function(){return null;})]).then(function(r){
+        var last=null, out="";
+        r[0].items.forEach(function(it){ var y=it.transform?Math.round(it.transform[5]):0; if(last!==null&&Math.abs(y-last)>2) out+="\n"; else if(out&&!/\s$/.test(out)) out+=" "; out+=it.str; last=y; });
+        if(r[1]&&pdfjsLib.OPS){ r[1].fnArray.forEach(function(fn){ if(fn===pdfjsLib.OPS.paintImageXObject||fn===pdfjsLib.OPS.paintJpegXObject) imgs++; }); }
+        return out;
+      });
+    })); }
+    return Promise.all(tasks).then(function(pagesText){ return {text:pagesText.join("\n"),pages:doc.numPages,kind:"pdf",images:imgs}; });
+  }, function(err){ if(err&&/password/i.test(err.name+err.message)) return {text:"",pages:null,kind:"pdf",encrypted:true}; throw err; });
+}
+
+/* ---------- Page ---------- */
+function $(id){return document.getElementById(id);}
+var fileData=null;
+var COLORS={head:"#7A8CA3",sum:"#B58900",job:["#003060","#0B4F9E","#3F7FCB","#7AA7DB","#A9C6E8","#C9DBF0"],edu:"#17663A",other:"#8A5A00"};
+function renderResult(R){
+  var h="";
+  var cls=R.must.length?"v-red":R.should.length?"v-amber":"v-green";
+  var head=R.must.length?"Not ready. Fix "+R.must.length+" thing"+(R.must.length>1?"s":"")+" before you apply.":R.should.length?"It meets the basic rules. "+R.should.length+" thing"+(R.should.length>1?"s":"")+" would make it stronger.":"It meets the rules we can check.";
+  var sub=(R.info.estimated?"About ":"")+R.info.pages+" page"+(R.info.pages>1?"s":"")+(R.info.estimated?" (estimated from the word count)":"")+" · "+R.info.words.toLocaleString()+" words · "+R.info.jobs+" job"+(R.info.jobs===1?"":"s")+" found";
+  h+='<div class="verdict '+cls+'" role="status"><h2>'+esc(head)+'</h2><p>'+esc(sub)+'</p></div>';
+  function block(title,arr,c,lab){ if(!arr.length) return ""; return '<h3 style="margin:18px 0 10px">'+title+'</h3>'+arr.map(function(x){return '<div class="flag '+c+'"><b><span class="tag '+c+'">'+lab+'</span>'+esc(x.t)+'</b><div>'+esc(x.d)+'</div></div>';}).join(""); }
+  h+=block("Fix before you apply",R.must,"red","Must fix");
+  h+=block("Worth improving",R.should,"amber","Improve");
+  if(R.good.length) h+='<h3 style="margin:18px 0 10px">Already right</h3>'+R.good.map(function(g){return '<div class="flag green">'+esc(g)+'</div>';}).join("");
+
+  if(R.info.sections.length>1){
+    var ji=0, bar="", leg="";
+    R.info.sections.forEach(function(s){ var col=s.kind==="job"?COLORS.job[Math.min(ji++,5)]:COLORS[s.kind]; s.col=col; bar+='<span style="width:'+Math.max(s.pct,1)+'%;background:'+col+'" title="'+esc(s.label)+': '+s.pct+'%"></span>'; });
+    var rows=R.info.sections.map(function(s){return '<tr><td><i style="display:inline-block;width:12px;height:12px;border-radius:3px;background:'+s.col+';margin-right:8px"></i>'+esc(s.label)+'</td><td>'+s.words+'</td><td>'+s.pct+'%</td><td>'+(s.kind==="job"&&s.endYear&&new Date().getFullYear()-s.endYear>=10?"Ended 10+ years ago":"")+'</td></tr>';}).join("");
+    h+='<h3 style="margin:26px 0 6px">Where your two pages go</h3><p class="sub">Each block is one part of your resume, sized by how much space it takes. If you need to cut, start with the biggest block that matters least to this job.</p><div class="bar" role="img" aria-label="Share of the resume used by each section">'+bar+'</div><div style="overflow-x:auto;margin-top:12px"><table><thead><tr><th scope="col">Part</th><th scope="col">Words</th><th scope="col">Share</th><th scope="col">Note</th></tr></thead><tbody>'+rows+'</tbody></table></div>';
+  }
+  if(R.info.match){ var M=R.info.match;
+    h+='<h3 style="margin:26px 0 6px">Match with the announcement: '+M.pct+'%</h3><p class="sub">These are the terms the announcement repeats most. Use its wording where it is true for you.</p><div class="grid2"><div class="card"><h3>In your resume ('+M.hit.length+')</h3><p>'+(M.hit.map(esc).join(", ")||"None yet")+'</p></div><div class="card"><h3>Not in your resume ('+M.miss.length+')</h3><p>'+(M.miss.map(esc).join(", ")||"None. Every main term appears.")+'</p></div></div>';
+  }
+  $("resultbody").innerHTML=h; $("result").hidden=false;
+  $("result").scrollIntoView({behavior:"smooth",block:"start"});
+}
+function run(){
+  var pasted=$("text").value, ann=$("ann").value;
+  $("err").hidden=true;
+  var src = fileData ? Object.assign({},fileData) : (pasted.trim().length>=40 ? {text:pasted,kind:"text"} : null);
+  if(!src){ $("err").textContent="Add your resume first. Choose the file, or paste the text."; $("err").hidden=false; return; }
+  src.announcement=ann;
+  renderResult(analyze(src));
+}
+function onFile(f){
+  if(!f) return;
+  $("err").hidden=true; $("filestate").textContent="Reading "+f.name+" on your device...";
+  var ext=(f.name.split(".").pop()||"").toLowerCase();
+  if(f.size>5*1024*1024){ $("filestate").textContent=""; $("err").textContent="That file is over 5 MB, which is too large for this tool and much larger than a text resume should be. Remove images and save it again, or paste the text."; $("err").hidden=false; return; }
+  f.arrayBuffer().then(function(buf){
+    if(ext==="pdf") return readPdf(buf);
+    if(ext==="docx") return readDocx(buf);
+    if(ext==="txt"||ext==="rtf") return {text:new TextDecoder().decode(buf).replace(/\{\\[^}]*\}|\\[a-z]+-?\d* ?|[{}]/g,ext==="rtf"?"":"$&"),kind:"text"};
+    throw new Error("type");
+  }).then(function(d){
+    d.name=f.name; d.size=f.size; fileData=d; $("text").value="";
+    $("filestate").textContent="Read "+f.name+(d.pages?" · "+d.pages+" page"+(d.pages>1?"s":""):"")+" · "+words(d.text).length.toLocaleString()+" words. Nothing was uploaded.";
+    run();
+  }).catch(function(e){
+    fileData=null; $("filestate").textContent="";
+    $("err").textContent = e.message==="type" ? "Please choose a PDF or a Word .docx file, or paste the text instead." : e.message==="no pdf reader" ? "The PDF reader could not load, which happens with no internet connection. Paste your resume text into the box instead." : e.message==="old browser" ? "This browser is too old to open Word files here. Paste your resume text into the box instead." : "We could not read that file. If it is an old .doc file, save it as .docx or PDF, or paste the text instead.";
+    $("err").hidden=false;
+  });
+}
+var SAMPLE="JORDAN A. RIVERA\nSpringfield, VA | jordan.rivera@example.com | (703) 555-0148\n\nSUMMARY\nIT specialist with 12 years of experience in systems administration and customer support for federal and commercial clients. Team player with a proven track record. Detail-oriented and results-driven.\n\nWORK EXPERIENCE\n\nIT Specialist (SYSADMIN), GS-2210-12\nDepartment of Veterans Affairs, Washington, DC\n03/2021 - Present | 40 hours per week\n- Administer 140 Windows and Linux servers supporting 3,200 users across 6 medical centers.\n- Cut patch backlog from 45 days to 9 days by automating deployment with PowerShell and Ansible.\n- Responsible for various tasks as needed on a daily basis in order to keep systems running.\n\nSystems Administrator\nNorthbridge Systems LLC, Reston, VA\n2016 - 2021\n- Responsible for server builds, backups and monitoring for 14 commercial clients.\n- Assisted with migration of 60 virtual machines to Azure, successfully completed two weeks early.\n- Duties included help desk escalation and vendor management.\n\nHelp Desk Technician\nCapital Tech Support Inc, Fairfax, VA\nJune 2011 - December 2015 | 40 hours per week\n- Worked on tickets for hardware, software and network issues for a 900-user call center.\n- Helped with imaging and deployment of laptops.\n- Utilized ServiceNow to track tickets. Supervisor: Dana Whitfield, (703) 555-0192, may contact.\n- Salary: $52,000 per year.\n\nEDUCATION\nBachelor of Science, Information Technology, George Mason University\n\nCERTIFICATIONS\nCompTIA Security+, 2022\n\nReferences available upon request.";
+var SAMPLE_ANN="IT Specialist (SYSADMIN) GS-2210-13. Specialized experience includes systems administration of Windows and Linux servers, patch management, configuration management, cloud migration to Azure, and automation with PowerShell. Experience with vulnerability remediation and patch management in a federal environment is required. Applicants must describe systems administration experience, cloud migration experience, and customer support for enterprise users. Knowledge of configuration management tools and vulnerability remediation is required.";
+if(typeof document!=="undefined") document.addEventListener("DOMContentLoaded",function(){
+  if(typeof pdfjsLib!=="undefined"&&window.PDF_WORKER){ pdfjsLib.GlobalWorkerOptions.workerSrc=window.PDF_WORKER; }
+  $("file").addEventListener("change",function(e){ onFile(e.target.files[0]); });
+  var dz=$("drop");
+  ["dragenter","dragover"].forEach(function(ev){dz.addEventListener(ev,function(e){e.preventDefault();dz.classList.add("over");});});
+  ["dragleave","drop"].forEach(function(ev){dz.addEventListener(ev,function(e){e.preventDefault();dz.classList.remove("over");});});
+  dz.addEventListener("drop",function(e){ if(e.dataTransfer&&e.dataTransfer.files[0]) onFile(e.dataTransfer.files[0]); });
+  $("text").addEventListener("input",function(){ if($("text").value.trim()){ fileData=null; $("filestate").textContent=""; $("file").value=""; } });
+  $("check").addEventListener("click",run);
+  $("sample").addEventListener("click",function(){ fileData=null; $("file").value=""; $("filestate").textContent=""; $("text").value=SAMPLE; $("ann").value=SAMPLE_ANN; run(); });
+  $("clear").addEventListener("click",function(){ fileData=null; $("file").value=""; $("filestate").textContent=""; $("text").value=""; $("ann").value=""; $("result").hidden=true; $("err").hidden=true; });
+  $("print").addEventListener("click",function(){window.print();});
+});
+if(typeof module!=="undefined"){module.exports={analyze:analyze,findJobs:findJobs,keyTerms:keyTerms,SAMPLE:SAMPLE,SAMPLE_ANN:SAMPLE_ANN};}
+
+</script>
+</body>
+</html>
