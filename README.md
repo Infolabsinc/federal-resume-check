@@ -41,3 +41,5 @@ Info Labs Inc is not affiliated with OPM or USAJOBS. This is not an official gov
 ## Third-party code
 
 PDF files are read with PDF.js by Mozilla, under the Apache License 2.0. See `LICENSE-pdfjs.txt`.
+
+That license covers only the two PDF.js files, `pdf.min.js` and `pdf.worker.min.js`. GitHub shows "Apache License 2.0" on this repository because of that file. Everything else here was written by Info Labs Inc.
